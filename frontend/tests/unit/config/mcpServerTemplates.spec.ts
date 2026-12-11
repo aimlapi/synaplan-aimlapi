@@ -53,4 +53,16 @@ describe('mcpServerTemplates', () => {
     expect(atlassian.authHeader).toBe('')
     expect(visibleMcpServerTemplates(false).map((t) => t.key)).not.toContain('atlassian')
   })
+
+  it('locks AI/ML API to its hosted MCP URL and keeps it opt-in', () => {
+    const aimlapi = findMcpServerTemplate('aimlapi')
+    expect(aimlapi.key).toBe('aimlapi')
+    expect(aimlapi.name).toBe('AI/ML API')
+    expect(isOAuthTemplate(aimlapi)).toBe(true)
+    expect(aimlapi.urlPrefill).toBe('https://mcp.aimlapi.com/mcp')
+    expect(new URL(aimlapi.urlPrefill ?? '').host).toBe('mcp.aimlapi.com')
+    expect(aimlapi.authHeader).toBe('')
+    expect(visibleMcpServerTemplates(false).map((t) => t.key)).not.toContain('aimlapi')
+    expect(visibleMcpServerTemplates(true).map((t) => t.key)).toContain('aimlapi')
+  })
 })

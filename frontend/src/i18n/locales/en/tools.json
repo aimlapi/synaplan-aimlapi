@@ -471,6 +471,11 @@
         "summary": "Image and video tools",
         "hint": "Save the connection, then sign in with your Higgsfield account. Browsing your history is read-only; creating images or videos needs write actions and uses your Higgsfield credits."
       },
+      "aimlapi": {
+        "name": "AI/ML API",
+        "summary": "AI tools and models",
+        "hint": "Save the connection, then sign in with your AI/ML API account. You can also choose Access key, set the header name to Authorization and paste Bearer followed by your AI/ML API key. Looking up models and checking your account are free; chat, generation, embeddings and tool runs are billed to your AI/ML API account."
+      },
       "atlassian": {
         "name": "Jira & Confluence",
         "summary": "Atlassian Cloud sign-in",

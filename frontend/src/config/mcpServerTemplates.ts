@@ -64,6 +64,14 @@ export const mcpServerTemplates: McpServerTemplate[] = [
     authMode: 'oauth',
     urlPrefill: 'https://mcp.higgsfield.ai/mcp',
   },
+  {
+    key: 'aimlapi',
+    icon: 'heroicons:cpu-chip',
+    name: 'AI/ML API',
+    authHeader: '',
+    authMode: 'oauth',
+    urlPrefill: 'https://mcp.aimlapi.com/mcp',
+  },
 ]
 
 export function visibleMcpServerTemplates(oauthEnabled: boolean): McpServerTemplate[] {

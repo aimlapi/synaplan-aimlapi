@@ -397,6 +397,11 @@
         "summary": "Görüntü ve video araçları",
         "hint": "Bağlantıyı kaydedin, ardından Higgsfield hesabınızla oturum açın. Geçmişe bakmak salt okunurdur; görüntü veya video oluşturmak yazma eylemleri ister ve Higgsfield kredilerinizi kullanır."
       },
+      "aimlapi": {
+        "name": "AI/ML API",
+        "summary": "Yapay zekâ araçları ve modelleri",
+        "hint": "Bağlantıyı kaydedin, ardından AI/ML API hesabınızla oturum açın. Erişim anahtarı seçeneğini de seçebilir, başlık adı olarak Authorization girip Bearer ve ardından AI/ML API anahtarınızı yapıştırabilirsiniz. Model arama ve hesap kontrolü ücretsizdir; sohbet, üretim, embedding ve araç çalıştırmaları AI/ML API hesabınıza faturalandırılır."
+      },
       "atlassian": {
         "name": "Jira ve Confluence",
         "summary": "Atlassian Cloud ile oturum açma",

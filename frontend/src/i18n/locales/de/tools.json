@@ -394,6 +394,11 @@
         "summary": "Bild- und Videowerkzeuge",
         "hint": "Speichere die Verbindung und melde dich danach mit deinem Higgsfield-Konto an. Der Verlauf ist nur lesend; Bilder oder Videos erzeugen braucht Schreibaktionen und verbraucht deine Higgsfield-Credits."
       },
+      "aimlapi": {
+        "name": "AI/ML API",
+        "summary": "KI-Werkzeuge und Modelle",
+        "hint": "Speichere die Verbindung und melde dich danach mit deinem AI/ML API-Konto an. Du kannst auch Zugangsschlüssel wählen, als Header-Namen Authorization eintragen und Bearer gefolgt von deinem AI/ML API-Schlüssel einfügen. Modellsuche und Kontoabfragen sind kostenlos; Chat, Generierung, Embeddings und Werkzeugaufrufe werden über dein AI/ML API-Konto abgerechnet."
+      },
       "atlassian": {
         "name": "Jira & Confluence",
         "summary": "Anmeldung mit Atlassian Cloud",

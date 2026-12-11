@@ -397,6 +397,11 @@
         "summary": "Herramientas de imagen y vídeo",
         "hint": "Guarda la conexión y, a continuación, inicia sesión con tu cuenta de Higgsfield. Consultar el historial es de solo lectura; crear imágenes o vídeos requiere acciones de escritura y consume tus créditos de Higgsfield."
       },
+      "aimlapi": {
+        "name": "AI/ML API",
+        "summary": "Herramientas y modelos de IA",
+        "hint": "Guarda la conexión y, a continuación, inicia sesión con tu cuenta de AI/ML API. También puedes elegir Clave de acceso, usar Authorization como nombre de la cabecera y pegar Bearer seguido de tu clave de AI/ML API. Buscar modelos y consultar tu cuenta es gratis; el chat, la generación, los embeddings y las ejecuciones de herramientas se cobran a tu cuenta de AI/ML API."
+      },
       "atlassian": {
         "name": "Jira y Confluence",
         "summary": "Inicio de sesión con Atlassian Cloud",
